@@ -588,6 +588,5 @@ This project is licensed under the MIT License.
 
 **⭐ If this project helped you, give it a star! ⭐**
 
-*Built with ❤️ in Lahore, Pakistan 🇵🇰*
 
 </div>
