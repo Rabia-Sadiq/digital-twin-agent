@@ -1,0 +1,41 @@
+# Environment variables (SENSITIVE - kabhi upload mat karo!)
+.env
+.env.local
+.env.production
+
+# Virtual environment
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+
+# Python cache
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# AI Model cache (bohot bada hota hai)
+.cache/
+models/
+
+# PDF manuals (optional - agar private hain)
+data/manuals/*.pdf
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# Hugging Face cache
+~/.cache/huggingface/
